@@ -14,7 +14,7 @@ Signed with throwaway test keys (not product keys). The firmware's server addres
 
 | Release | Purpose |
 |---|---|
-| 8, 12, 13 | Valid image and manifest |
+| 8, 12, 13, 14 | Valid image and manifest |
 | 9 | Manifest signature corrupted (must be rejected) |
 | 10 | `app.bin` truncated by 512 B (length mismatch, must be rejected) |
 | 11 | One byte of `app.bin` flipped (digest mismatch, must be rejected) |
